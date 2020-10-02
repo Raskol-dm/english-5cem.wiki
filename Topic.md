@@ -1,1 +1,1 @@
-This article is
+Special attention in this article is given to data mining and it's 
