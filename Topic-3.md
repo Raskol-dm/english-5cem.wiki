@@ -1,0 +1,11 @@
+Special attention in my topic is given to high education in Great Britain and it's admissions.
+Pupils going on to higher education or professional training usually take «А» level examinations in two or three subjects. Universities accept students mainly on the basis of their «A» level results, although they may interview them as well.
+There are more than 60 universities in the U.K. The leadinguniversities are Cambridge, Oxford and London. English universitiesdiffer from each other in traditions, general organization, internalgoverment, etc. ( et cetera ). Moreover, A university consists of a number of departments: art, law,music, economy, education, medicine, engineering, etc.
+After three years of study a student may proceed to a Bachelor'sdegree, and later to the degrees of Master and Doctor.
+The organization system of Oxford and Cambridge differs from thatof all other universities and colleges. The teachers are usually called Dons. Part of the teaching is by means of lectures organized by the university. Teaching is also carried out by tutorial system. This is the system of individual tuition where each student сhooses subjects of interest to him and studies them.
+
+Some students get scholarship but the number of these students is comparatively small. There are many sociaties and clubs at Cambridgeand Oxford. The most celebrating at Cambridge is the Debating Sociatyat which students discuss political and other questions with famouspoliticians and writers. Sporting activities are also numerous.
+
+The work and games, the traditions and customs, the jokes anddebates - all are parts of students' life there.
+
+At the end i would like to say, that idea of individualized learning is really cool. The student is immediately motivated to learn because he is interested in it. However, It should be mentioned that not many children from theworking-class families are able to receive the higher education as thefees are very high (more than L1000 a year). Besides that special feesare taken for books, for laboratory works, exams and so on.
