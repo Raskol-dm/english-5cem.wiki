@@ -1,1 +1,8 @@
-s
+Special attention in my topic is given to operating system. An operating system is a software that manages the computer hardware. Operating system acts as an intermediary between the user of a computer and computer hardware. The purpose of an operating system is to provide an environment in which a user can execute programs in a convenient and efficient manner.
+An operating system brings powerful benefits to computer software and software development. Without an operating system, every application would need to include its own UI, as well as the comprehensive code needed to handle all low-level functionality of the underlying computer, such as disk storage, network interfaces and et cetera. Considering the vast array of underlying hardware available, this would vastly bloat the size of every application and make software development impractical.
+
+Instead, many common tasks, such as sending a network packet or displaying text on a standard output device, such as a display, can be offloaded to system software that serves as an intermediary between the applications and the hardware. The system software provides a consistent and repeatable way for applications to interact with the hardware without the applications needing to know any details about the hardware.
+
+As long as each application accesses the same resources and services in the same way, that system software -- the operating system -- can service almost any number of applications. This vastly reduces the amount of time and coding required to develop and debug an application, while ensuring that users can control, configure and manage the system hardware through a common and well-understood interface.
+
+At the end i would like to say, Nowadays there are many convenient operating systems available, the most popular are windows, linux, unix and et centra. All of them serve for user interaction with computer hardware. You just need to choose convenient.
