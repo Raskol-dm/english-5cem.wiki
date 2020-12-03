@@ -9,7 +9,7 @@ In turn, providers of cloud computing services can benefit from significant econ
 
 What cloud computing services are available?
 
-Cloud computing services cover a vast range of options now, from the basics of storage, networking, and processing power through to natural language processing and artificial intelligence as well as standard office applications. Pretty much any service that doesn't require you to be physically close to the computer hardware that you are using can now be delivered via the cloud.
+Cloud computing services cover a vast range of options now, from the basics of storage, networking, and processing power through to natural language processing and artificial intelligence as well as standard office applications. Pretty much services that doesn't require you to be physically close to the computer hardware that you are using can now be delivered via the cloud.
 
 Top benefits of cloud computing
 
