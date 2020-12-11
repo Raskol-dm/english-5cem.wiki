@@ -1,1 +1,13 @@
-Moscow
+Special attention in my topic is given to Russian Federation and it's capital - Moscow. 
+Russia is the largest country in the world occupying the total area of about 17 million square kilometres. Taking up an enormous space,this awesome country often called a bridge between the East and the West. It's a country of snow-covered plains and sizzling seaside, never-ending forests and high peaks, vibrant cities and forlorn
+villages. The longest mountain chains are the Urals, separating Europe from Asia. The most important and major  Russia's river and Europe's biggest river is Volga. The world's deepest lake --- Lake Baikal, also located in Russia. Russia's climate varies dramatically, from the deep Arctic chill of
+the far north to the scaring desert heat of some inland areas further south. 
+ Russia has one of the world's most diverse societies - as many as 160 ethnic groups live here. This may appear to be a significant population for the country, however its density is low because of the country's vast size. Majority part of the population around three-quarters of them live in
+cities. 
+The two major ones are the Moscow with more than 10 million people, and St. Petersburg with more than four million. Moscow is the capital and the largest city of Russia, its major political, economic, cultural, religious, financial, educational, and transportation centre. It was founded in 1147 by the Prince of Suzdal, Yury Dolgoruky. A major feature of Moscow's present development is the establishment of the industries requiring highly-skilled labour, as well as the development of new technologies and know-how. Alongside industrial development much attention is paid by the city administration to the construction of cultural, educational institutions and sport facilities. Nevertheless,  Moscow is growing faster than other cities. This problem depends on the fact that all major centers of Russian companies are located in capital, and all the taxies from these companies pay to Moskow.
+In addition, Moscow also has an another dramatic problem - transport. Population in Moscow is constantly growing, the number of transporters is also increasing.  the permanent need for new ways of solving the problem is urgent. 
+ The country is now pushing to diversify its economy, develop small business and invest in human capital. The government launched a multi-billion investment program in nanotechnology and started an ambitious social scheme to boost the sectors of housing, agriculture, healthcare and education.
+At the end of my topic, i would like to say that The democratic reforms carried out now in Russia which aiming at developments in
+scientific, economic political spheres will make our lives better.
+
+
