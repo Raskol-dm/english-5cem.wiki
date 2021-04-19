@@ -1,1 +1,27 @@
-f
+Internet Communication in the Development of Business Relationships
+During the last decade, the Internet has gained attention in a number of studies due to its influence on organizations’ communication and business. Business relationships are of a great importance in industrial markets. And as a crucial condition for an effective operation of business relationships, numerous studies stress out the importance of a good communication between actors, especially today in the age of globalization and internationalization of businesses. Consequently, in my presentation i explore how Internet communication facets (frequency, direction, mode and content) vary throughout the process of the relationship development and stages of a business relationship. 
+
+Internet communication can be defined as sharing of information between companies through the Internet as the medium. Main forms of Internet communication are e.g. email, websites, and extranets. Business relationships are processes of continuous interaction and exchange between buyers and sellers in the setting of the industrial market. The process of the relationship development embraces the stages through which relationships evolve. However, before we start talking about stages of communication we have to understand the Characteristics of Internet Communication.
+
+Frequency
+Frequency refers to the amount of communication and/or duration of the contact between companies. In connection, Internet increases frequency of communication between organizations. Consequently, the Internet increases the amount  due to enabling actors to interact regardless a major physical distanceof exchanged information. Communication flow on theInternet is much easier and speed of transmission is increased, compared to other means  of communication, which results with time effectiveness.
+
+Direction
+Direction of communication focuses on the patterns of contacts between organizations and can be unidirectional and bidirectional or multidirectional. due to open exchange and sharing of information, the Internet provides seamless linkage between companies and allows multiple user participation. Therefore, it enables customers to initiate communication. Moreover, it makes one-to-one interactive communication possible . Likewise, it gives companies the ability to customize communication and interact with each single customer on a one-to-one basis.
+
+Modality
+Modality or medium of communication refers to the method used to transmit information. Scientists classify modes of communication as commercial or 
+noncommercial, and personal or impersonal. Commercial modes are controlled by an organization, unlike non-commercial ones that are controlled by a third party. Personal modes support one-to-one whereas impersonal ones support mass communication. The Internet provides all these communication models, from email to be an example of lean communication to videoconferencing as an example of rich communication.
+
+Content
+Content of communication relates to the message or type of information that is transmitted. Studies indicate that information exchanged through Internet communication are more detailed, accurate and transparent. Studies indicate that information exchanged through Internet communication are more detailed, accurate and transparent.  Also, the Internet enables to all involved parties an access to significant information, and therefore makes communication in relationship more transparent. Classified the types of marketing information exchanged between parties into those regarding the physical inventory, promotional activities, product characteristics, pricing structures, and market conditions.
+
+Internet Communication through the Development of a Business Relationship
+Business-to-business (B-to-B) relationships can be placed on a wide continuum. On the one side are placed discrete, or transactional relationships, where parties do not aim at developing a strong relationship. As a result, communication in such relationships is very limited and of a narrow content.
+ In such relationships an exchange relies very much on a price, and parties easily switch partners since there is no sense of commitment.On the other end of the continuum positioned are relationships characterized by commitment and long-term perspective where parties engage in social 
+exchange. A relationship development process refers to the change of stages from the one side of that continuum to another. 
+
+One of the scientist - Ford  suggests five stages through which business relationships develop over time - pre-relationship stage, early stage, stage of development, long-term stage, and final stage. He analyses the process through the change of variables of experience, uncertainty, distance, commitment, and adaptation. According to Ford, the process of relationship development is characterized by: (1) the increasing experience of both 
+parties in the relationship, (2) the reduction in their uncertainty, (3) the reduction of social, geographical, cultural, technical, and time distance, (4) the growth of commitment, and (5) the increase of adaptations.
+
+In conclusion of my presentation i would like to say that companies have available a variety of Internet communication tools, which differ in the level of interactivity and individualization.
