@@ -34,7 +34,7 @@ SDLC consists of the following actions:
 5. Deployment and maintenance . The software is deployed upon approval for release.
 6. Service : This stage takes place after the product is put into service. It involves modifying some functions for some time.
 
-
+In conclusion, I would like to say that without understanding the basic process of software development it will not be possible to develop any product. Following the above methods of software development it is really possible to reach the final product. Main desire and quality plan.
 
 
 
